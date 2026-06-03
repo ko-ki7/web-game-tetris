@@ -1,0 +1,10 @@
+body {
+  background: #222;
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+}
+
+canvas {
+  background: #000;
+}
